@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env*
+*.local
+*.log
+*.backup.json
+good-company-*.json
+持有关系*.json
